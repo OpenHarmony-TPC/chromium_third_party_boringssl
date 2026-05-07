@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "boringssl",
+        "License": "Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "b94d71f87ff943a617d77f3ff029f9a01a1ec6bc",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://boringssl.googlesource.com/boringssl.git@b94d71f87ff943a617d77f3ff029f9a01a1ec6bc",
+        "Description": "BoringSSL 是 Google 创建的 OpenSSL 分支"
+    }
+]
